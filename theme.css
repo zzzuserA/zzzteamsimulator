@@ -470,3 +470,29 @@ main > .chars .char > .deleteAgent{
     height:52px;
   }
 }
+
+
+/* Let agent specialty and usage text wrap only when a narrow card needs it. */
+main > .chars .char > .meta{
+  width:100%;
+  min-width:0;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  line-height:14px;
+  text-align:center;
+  align-self:center;
+}
+main > .chars .char{
+  grid-template-rows:58px 16px minmax(14px,auto) 17px 38px;
+}
+main > .chars .char:not(:has(.meta2)){
+  grid-template-rows:58px 16px minmax(14px,auto) 38px;
+}
+@media(max-width:560px){
+  main > .chars .char{
+    grid-template-rows:52px 16px minmax(14px,auto) 17px 38px;
+  }
+  main > .chars .char:not(:has(.meta2)){
+    grid-template-rows:52px 16px minmax(14px,auto) 38px;
+  }
+}
