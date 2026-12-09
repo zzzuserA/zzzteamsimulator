@@ -472,24 +472,28 @@ main > .chars .char > .deleteAgent{
 }
 
 
-/* Keep specialty and usage on one line with only a slight fit adjustment. */
+/* Center agent metadata and scale it to fit inside each card without wrapping. */
 main > .chars .char{
   container-type:inline-size;
   grid-template-rows:58px 16px 14px 17px 38px;
 }
 main > .chars .char > .meta{
+  display:block;
   width:100%;
   min-width:0;
+  max-width:100%;
   box-sizing:border-box;
-  padding-inline:1px;
+  padding-inline:2px;
+  margin-inline:auto;
   white-space:nowrap;
-  overflow:visible;
+  overflow:hidden;
   text-overflow:clip;
   overflow-wrap:normal;
-  font-size:clamp(9px,9.5cqw,10px);
-  letter-spacing:-.3px;
+  font-size:clamp(7px, min(10cqw, 12px), 12px);
+  letter-spacing:normal;
   line-height:14px;
   text-align:center;
+  justify-self:center;
   align-self:center;
 }
 main > .chars .char:not(:has(.meta2)){
