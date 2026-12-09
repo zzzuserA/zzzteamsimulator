@@ -529,3 +529,16 @@ main > .chars .char .infinity-font{
   font-weight:400;
   letter-spacing:0;
 }
+
+
+/* Bangboo selection cards need only image, name, and attribute rows. */
+main > .chars .char[data-bangboo]{
+  grid-template-rows:58px 16px 14px;
+  row-gap:4px;
+  min-height:0;
+}
+@media(max-width:560px){
+  main > .chars .char[data-bangboo]{
+    grid-template-rows:52px 16px 14px;
+  }
+}
