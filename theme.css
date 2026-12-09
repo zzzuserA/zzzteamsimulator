@@ -472,7 +472,7 @@ main > .chars .char > .deleteAgent{
 }
 
 
-/* Keep specialty and usage on one line; scale text down like the constellation label. */
+/* Keep specialty and usage on one line with only a slight fit adjustment. */
 main > .chars .char{
   container-type:inline-size;
   grid-template-rows:58px 16px 14px 17px 38px;
@@ -481,13 +481,13 @@ main > .chars .char > .meta{
   width:100%;
   min-width:0;
   box-sizing:border-box;
-  padding-inline:3px;
+  padding-inline:1px;
   white-space:nowrap;
   overflow:visible;
   text-overflow:clip;
   overflow-wrap:normal;
-  font-size:clamp(7px,8.5cqw,10px);
-  letter-spacing:-.2px;
+  font-size:clamp(9px,9.5cqw,10px);
+  letter-spacing:-.3px;
   line-height:14px;
   text-align:center;
   align-self:center;
