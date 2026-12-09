@@ -398,3 +398,75 @@ main > .teams .moveActions{top:-51px}
 @media(max-width:360px){
   main > .teamTopActions > button,main > .teamTopActions #builder-transfer > button{padding-right:6px;padding-left:6px}
 }
+
+
+/* Agent selection cards: use fixed rows and identical gaps for every agent. */
+main > .chars .char{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:58px 16px 14px 17px 38px;
+  row-gap:4px;
+  align-content:start;
+  justify-items:center;
+  justify-content:stretch;
+  min-height:0;
+  padding:7px 5px;
+}
+main > .chars .char > img,
+main > .chars .char > .initial{
+  width:58px;
+  height:58px;
+  margin:0;
+  align-self:center;
+  justify-self:center;
+}
+main > .chars .char > strong{
+  align-self:center;
+  margin:0;
+  line-height:16px;
+}
+main > .chars .char > .meta{
+  align-self:center;
+  margin:0;
+  padding:0;
+  line-height:14px;
+  white-space:nowrap;
+}
+main > .chars .char > .meta2{
+  align-self:center;
+  margin:0!important;
+  padding:0!important;
+  line-height:17px!important;
+}
+main > .chars .char > .conv{
+  align-self:stretch;
+  justify-self:center;
+  margin:0!important;
+}
+main > .chars .char:not(:has(.meta2)){
+  grid-template-rows:58px 16px 14px 38px;
+}
+main > .chars .char > .deleteAgent{
+  position:absolute;
+  top:4px;
+  right:4px;
+  width:auto;
+  min-height:0;
+  margin:0!important;
+  padding:2px 5px;
+  font-size:9px;
+}
+@media(max-width:560px){
+  main > .chars .char{
+    grid-template-rows:52px 16px 14px 17px 38px;
+    row-gap:4px;
+  }
+  main > .chars .char:not(:has(.meta2)){
+    grid-template-rows:52px 16px 14px 38px;
+  }
+  main > .chars .char > img,
+  main > .chars .char > .initial{
+    width:52px;
+    height:52px;
+  }
+}
