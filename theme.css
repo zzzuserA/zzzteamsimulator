@@ -507,3 +507,12 @@ main > .chars .char:not(:has(.meta2)){
     grid-template-rows:52px 16px 14px 38px;
   }
 }
+
+
+/* Keep agent name, specialty and constellation text in the same color. */
+main > .chars .char > strong,
+main > .chars .char > .meta,
+main > .chars .char > .meta2{
+  color:#f7f7f2!important;
+  -webkit-text-fill-color:#f7f7f2;
+}
