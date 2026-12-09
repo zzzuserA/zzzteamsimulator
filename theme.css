@@ -509,11 +509,20 @@ main > .chars .char:not(:has(.meta2)){
 }
 
 
-/* Restore the original muted color for specialty and constellation details. */
-main > .chars .char > .meta,
-main > .chars .char > .meta2{
+/* Specialty stays muted; constellation text keeps the agent-name color. */
+main > .chars .char > .meta{
   color:var(--muted)!important;
   -webkit-text-fill-color:var(--muted);
+}
+main > .chars .char > .meta2{
+  color:#f7f7f2!important;
+  -webkit-text-fill-color:#f7f7f2;
+}
+
+/* Use the same balanced infinity glyph in rarity selectors. */
+#rarity,
+#newRarity{
+  font-family:"DejaVu Sans","Noto Sans Symbols 2","Segoe UI Symbol",sans-serif;
 }
 
 
