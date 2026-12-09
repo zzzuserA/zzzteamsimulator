@@ -480,11 +480,14 @@ main > .chars .char{
 main > .chars .char > .meta{
   width:100%;
   min-width:0;
+  box-sizing:border-box;
+  padding-inline:3px;
   white-space:nowrap;
-  overflow:hidden;
+  overflow:visible;
   text-overflow:clip;
   overflow-wrap:normal;
-  font-size:clamp(8px,10cqw,12px);
+  font-size:clamp(7px,8.5cqw,10px);
+  letter-spacing:-.2px;
   line-height:14px;
   text-align:center;
   align-self:center;
