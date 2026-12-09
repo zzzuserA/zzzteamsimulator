@@ -516,3 +516,15 @@ main > .chars .char > .meta2{
   color:#f7f7f2!important;
   -webkit-text-fill-color:#f7f7f2;
 }
+
+
+/* Render the infinity rarity mark with two exactly matching loops. */
+main > .chars .char .infinity-rarity{
+  display:inline-block;
+  width:1.05em;
+  height:.62em;
+  vertical-align:-.035em;
+  overflow:visible;
+  fill:currentColor;
+  flex:none;
+}
