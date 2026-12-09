@@ -519,11 +519,7 @@ main > .chars .char > .meta2{
   -webkit-text-fill-color:#f7f7f2;
 }
 
-/* Use the same balanced infinity glyph in rarity selectors. */
-#rarity,
-#newRarity{
-  font-family:"DejaVu Sans","Noto Sans Symbols 2","Segoe UI Symbol",sans-serif;
-}
+/* Rarity selector styling remains unchanged. */
 
 
 /* Use a font with a balanced, left-right symmetric infinity glyph. */
